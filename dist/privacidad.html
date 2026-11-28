@@ -12,42 +12,196 @@
 <body>
   <main class="wrap privacy install-guide">
     <a href="./" class="brand"><img src="assets/guardian.png" width="44" height="44" alt=""><span>AURIC <b>CODE</b></span></a>
-    <p class="eyebrow">TRANSPARENCIA Y PRIVACIDAD · ECOSISTEMA AURIC</p>
-    <h1>Política de Privacidad</h1>
-    <p>Documento informativo para los usuarios de <strong>AuricCode</strong> y su integración compartida dentro del ecosistema <strong>Auric Apps</strong>.</p>
-    <div class="info-note">Espacio legal preparado para la versión definitiva de la Política de Privacidad. Contacto oficial: <a href="mailto:support.auriccode@gmail.com">support.auriccode@gmail.com</a>.</div>
+    <p class="eyebrow">POLÍTICA DE PRIVACIDAD · PRIVACY POLICY</p>
+    <h1>Política de privacidad</h1>
+    <p>Aplica a <strong>AuricAI</strong>, <strong>Auric Code</strong> (incluido <strong>Auric Remote</strong>) y sus sitios web: <a href="https://auric-ai-web.web.app/">auric-ai-web.web.app</a> y <a href="https://auric-code-web.web.app/">auric-code-web.web.app</a>.</p>
+    <div class="info-note">Última actualización: 28 de noviembre de 2026 · Last updated: November 28, 2026 · Contacto: <a href="mailto:support.auriccode@gmail.com">support.auriccode@gmail.com</a>.</div>
 
     <nav class="index-links" aria-label="Secciones de privacidad">
-      <a href="#responsable">Responsable</a>
-      <a href="#datos">Datos y permisos locales</a>
-      <a href="#uso">Uso y revocación</a>
-      <a href="#contacto">Contacto</a>
-      <a href="condiciones.html">Condiciones del Servicio</a>
+      <a href="#es">Español</a>
+      <a href="#datos-google">Datos de Google</a>
+      <a href="#en">English Version</a>
+      <a href="condiciones.html">Condiciones de uso</a>
     </nav>
 
     <!-- AURIC_LEGAL_CONTENT_START -->
-    <section id="responsable">
-      <h2>1. Responsable y alcance</h2>
-      <p>Esta Política de Privacidad aplica a la aplicación de escritorio <strong>AuricCode</strong> para Windows y a su sitio web oficial <a href="https://auric-code-web.web.app/">auric-code-web.web.app</a>, parte del ecosistema compartido <strong>Auric Apps</strong> junto con <strong>AuricAI</strong>.</p>
+    <section id="es">
+      <h2>1. Responsable</h2>
+      <p>Auric es un proyecto gratuito y sin fines de lucro, desarrollado desde Chile. Para cualquier consulta sobre tus datos: <a href="mailto:support.auriccode@gmail.com"><strong>support.auriccode@gmail.com</strong></a>.</p>
     </section>
 
     <section id="datos">
-      <h2>2. Datos, herramientas locales e integraciones</h2>
-      <p>AuricCode puede operar de forma local sobre las carpetas que el usuario abra en su ordenador bajo sus permisos explícitos. Adicionalmente, si el usuario decide conectar una cuenta Auric o integraciones de Google mediante OAuth 2.0 y Google Picker, el acceso se limita estrictamente a los permisos aprobados.</p>
+      <h2>2. Qué datos se tratan y dónde se guardan</h2>
       <ul>
-        <li>Las herramientas sobre archivos locales, terminal o Git funcionan únicamente dentro del espacio autorizado por el usuario en modo Code.</li>
-        <li>Los conectores externos se activan solo bajo consentimiento expreso del titular de la cuenta.</li>
+        <li><strong>Cuenta.</strong> Si creas una cuenta, se usan tu correo electrónico y tu contraseña mediante Firebase Authentication (Google). Auric no ve ni guarda tu contraseña en texto legible.</li>
+        <li><strong>Chats de AuricAI.</strong> Se guardan en Firestore (Google Cloud), asociados a tu cuenta, únicamente para que puedas usarlos entre dispositivos. Solo se guarda lo que entra al chat. Puedes borrar tus chats desde la aplicación.</li>
+        <li><strong>Chats temporales.</strong> No se guardan en ningún lugar.</li>
+        <li><strong>Límites de uso.</strong> Auric Free tiene límites de uso. Un servidor intermedio (Cloudflare Workers) solo cuenta el uso asociado a tu cuenta para aplicarlos; no guarda el contenido de tus mensajes. Los límites se aplican únicamente a Auric Free: siempre puedes usar tus propias API keys.</li>
+        <li><strong>Auric Code.</strong> Tus conversaciones, archivos de proyecto, ajustes y credenciales se guardan en tu propio dispositivo. Si usas Auric Remote (opcional, para vincular teléfono y PC), la información necesaria para esa conexión pasa por Firebase mientras la vinculación está activa.</li>
+        <li><strong>Datos técnicos.</strong> Los servicios utilizados (Firebase, Cloudflare) pueden registrar datos técnicos, como la dirección IP, por razones de seguridad y funcionamiento.</li>
+        <li>Auric no usa publicidad ni analíticas de seguimiento, y no vende datos.</li>
+      </ul>
+    </section>
+
+    <section id="proveedores-ia">
+      <h2>3. Proveedores de inteligencia artificial</h2>
+      <p>Para responderte, el contenido de tu conversación (y los archivos, imágenes o contexto que decidas incluir) se envía a través de un servidor intermedio al proveedor del modelo en uso. Algunos de los proveedores que se pueden usar son Google (Gemini), Groq, Cloudflare Workers AI, OpenRouter, Mistral AI, Hugging Face y NVIDIA, y pueden añadirse, cambiarse o quitarse con el tiempo. Cada proveedor trata esa información según sus propios términos y políticas, y puede conservarla; algunos planes gratuitos pueden usarla para mejorar sus modelos. <strong>No incluyas información sensible o confidencial</strong> (contraseñas, claves, datos de terceros) en tus mensajes.</p>
+      <p>Si usas tus propias API keys, la información se envía al proveedor que elijas, que la trata según sus propios términos. Si usas modelos locales en tu dispositivo, los datos no salen de él.</p>
+    </section>
+
+    <section id="dispositivo">
+      <h2>4. Auric Code actúa sobre tu dispositivo</h2>
+      <p>Auric Code puede leer y modificar archivos y ejecutar comandos en tu dispositivo solo según los permisos que concedas. Lo que el agente lea puede enviarse al proveedor del modelo como parte de la conversación, según lo descrito en la sección 3.</p>
+    </section>
+
+    <section id="conectores">
+      <h2>5. Conectores y servicios de terceros</h2>
+      <p>Si conectas servicios como GitHub o Google, las credenciales de acceso (tokens) se guardan cifradas en tu dispositivo con el almacenamiento seguro del sistema. Los datos van del servicio a tu dispositivo y solo se envían al modelo cuando le pides al agente usarlos. No se guardan en servidores de Auric. Puedes revocar el acceso en cualquier momento desde la configuración de seguridad de la cuenta de cada servicio o desde Auric.</p>
+    </section>
+
+    <section id="datos-google">
+      <h2>6. Datos de Google</h2>
+      <ul>
+        <li>Con Google Picker solo se accede a los archivos que tú eliges.</li>
+        <li>Solo se accede a los datos de Google que autorizas y solo para ofrecerte las funciones que pides.</li>
+        <li>Esos datos no se venden, no se usan para publicidad, no se usan para entrenar modelos de inteligencia artificial y nadie los lee, salvo con tu consentimiento, por seguridad o por obligación legal.</li>
+        <li>El uso y la transferencia a cualquier otra aplicación de la información recibida de las API de Google cumplirá con la Política de datos de usuario de los servicios de API de Google (Google API Services User Data Policy), incluidos los requisitos de uso limitado (Limited Use).</li>
       </ul>
     </section>
 
     <section id="uso">
-      <h2>3. Uso, resguardo y control del usuario</h2>
-      <p>Los datos y credenciales autorizados se emplean exclusivamente para ejecutar las funciones solicitadas por el usuario en la aplicación. Puedes revocar cualquier permiso de Google o desconectar la cuenta Auric en cualquier momento.</p>
+      <h2>7. Para qué se usan los datos</h2>
+      <p>Solo para ofrecer y mantener el servicio: iniciar sesión, sincronizar tus chats, aplicar los límites de uso, responder a tus mensajes y proteger el servicio de abusos.</p>
+    </section>
+
+    <section id="conservacion">
+      <h2>8. Conservación y borrado</h2>
+      <p>Los chats de AuricAI se conservan hasta que los borres. Puedes eliminar tu cuenta y, con ella, todos los datos asociados (chats y registros de uso). Los proveedores de IA tienen sus propios plazos de conservación, que Auric no controla.</p>
+    </section>
+
+    <section id="compartir">
+      <h2>9. Con quién se comparten los datos</h2>
+      <p>Auric no vende ni alquila tus datos. Solo se comparten con los proveedores de infraestructura (Google Firebase y Google Cloud, Cloudflare), con los proveedores de IA descritos arriba y cuando una ley lo exija.</p>
+    </section>
+
+    <section id="transferencias">
+      <h2>10. Transferencias internacionales</h2>
+      <p>Los servicios utilizados pueden procesar datos fuera de Chile, incluyendo Estados Unidos.</p>
+    </section>
+
+    <section id="seguridad">
+      <h2>11. Seguridad</h2>
+      <p>Se usan servicios con cifrado en tránsito y almacenamiento seguro para las credenciales. Ningún sistema es infalible; haz copias de seguridad de lo importante.</p>
+    </section>
+
+    <section id="derechos">
+      <h2>12. Tus derechos</h2>
+      <p>Puedes acceder a tus datos, corregirlos, eliminarlos y oponerte a su tratamiento, conforme a la ley aplicable. Para cualquier consulta: <a href="mailto:support.auriccode@gmail.com">support.auriccode@gmail.com</a>.</p>
+    </section>
+
+    <section id="edad">
+      <h2>13. Edad</h2>
+      <p>Auric está pensado para personas de 14 años o más. Auric no verifica la edad de los usuarios ni recopila datos para hacerlo.</p>
+    </section>
+
+    <section id="cambios">
+      <h2>14. Cambios</h2>
+      <p>Esta política puede actualizarse. La versión vigente es la publicada aquí, con su fecha.</p>
     </section>
 
     <section id="contacto">
-      <h2>4. Contacto y actualización</h2>
-      <p>Para consultas sobre privacidad, solicitudes de información o soporte del ecosistema AuricCode y AuricAI, escribe a <a href="mailto:support.auriccode@gmail.com">support.auriccode@gmail.com</a>.</p>
+      <h2>15. Contacto</h2>
+      <p><a href="mailto:support.auriccode@gmail.com">support.auriccode@gmail.com</a></p>
+    </section>
+
+    <section id="en" lang="en">
+      <p class="eyebrow">PART 2 — ENGLISH · PRIVACY POLICY</p>
+      <h2>1. Responsible party</h2>
+      <p>Auric is a free, non-profit project developed from Chile. For any question about your data: <a href="mailto:support.auriccode@gmail.com"><strong>support.auriccode@gmail.com</strong></a>.</p>
+    </section>
+
+    <section id="en-data" lang="en">
+      <h2>2. What data is processed and where it is stored</h2>
+      <ul>
+        <li><strong>Account.</strong> If you create an account, your email address and password are handled through Firebase Authentication (Google). Auric does not see or store your password in readable form.</li>
+        <li><strong>AuricAI chats.</strong> They are stored in Firestore (Google Cloud), linked to your account, only so you can use them across devices. Only what goes into the chat is saved. You can delete your chats from the app.</li>
+        <li><strong>Temporary chats.</strong> They are not stored anywhere.</li>
+        <li><strong>Usage limits.</strong> Auric Free has usage limits. An intermediary server (Cloudflare Workers) only counts the usage linked to your account in order to apply them; it does not store the content of your messages. The limits apply only to Auric Free: you can always use your own API keys.</li>
+        <li><strong>Auric Code.</strong> Your conversations, project files, settings and credentials are stored on your own device. If you use Auric Remote (optional, to link phone and PC), the information needed for that connection passes through Firebase while the link is active.</li>
+        <li><strong>Technical data.</strong> The services used (Firebase, Cloudflare) may log technical data, such as the IP address, for security and operation.</li>
+        <li>Auric does not use advertising or tracking analytics, and does not sell data.</li>
+      </ul>
+    </section>
+
+    <section id="en-ai" lang="en">
+      <h2>3. AI providers</h2>
+      <p>To answer you, the content of your conversation (and any files, images or context you choose to include) is sent through an intermediary server to the model provider in use. Some of the providers that may be used are Google (Gemini), Groq, Cloudflare Workers AI, OpenRouter, Mistral AI, Hugging Face and NVIDIA, and they may be added, changed or removed over time. Each provider handles that information under its own terms and policies and may retain it; some free plans may use it to improve their models. <strong>Do not include sensitive or confidential information</strong> (passwords, keys, third-party data) in your messages.</p>
+      <p>If you use your own API keys, the information is sent to the provider you choose, which handles it under its own terms. If you use local models on your device, data does not leave it.</p>
+    </section>
+
+    <section id="en-device" lang="en">
+      <h2>4. Auric Code acts on your device</h2>
+      <p>Auric Code can read and modify files and run commands on your device only according to the permissions you grant. What the agent reads may be sent to the model provider as part of the conversation, as described in section 3.</p>
+    </section>
+
+    <section id="en-connectors" lang="en">
+      <h2>5. Connectors and third-party services</h2>
+      <p>If you connect services such as GitHub or Google, access credentials (tokens) are stored encrypted on your device using the system's secure storage. Data flows from the service to your device and is sent to the model only when you ask the agent to use it. It is not stored on Auric's servers. You can revoke access at any time from each service's account security settings or from Auric.</p>
+    </section>
+
+    <section id="en-google" lang="en">
+      <h2>6. Google user data</h2>
+      <ul>
+        <li>With Google Picker, only the files you choose are accessed.</li>
+        <li>Only the Google data you authorize is accessed, and only to provide the features you request.</li>
+        <li>That data is not sold, not used for advertising, not used to train artificial intelligence models, and not read by anyone except with your consent, for security purposes or to comply with the law.</li>
+        <li>Auric's use and transfer to any other app of information received from Google APIs will adhere to the Google API Services User Data Policy, including the Limited Use requirements.</li>
+      </ul>
+    </section>
+
+    <section id="en-purpose" lang="en">
+      <h2>7. Why data is used</h2>
+      <p>Only to provide and maintain the service: signing in, syncing your chats, applying usage limits, answering your messages and protecting the service from abuse.</p>
+    </section>
+
+    <section id="en-retention" lang="en">
+      <h2>8. Retention and deletion</h2>
+      <p>AuricAI chats are kept until you delete them. You can delete your account and, with it, all associated data (chats and usage records). AI providers have their own retention periods, which Auric does not control.</p>
+    </section>
+
+    <section id="en-sharing" lang="en">
+      <h2>9. Who data is shared with</h2>
+      <p>Auric does not sell or rent your data. It is only shared with infrastructure providers (Google Firebase and Google Cloud, Cloudflare), with the AI providers described above, and when required by law.</p>
+    </section>
+
+    <section id="en-transfers" lang="en">
+      <h2>10. International transfers</h2>
+      <p>The services used may process data outside Chile, including in the United States.</p>
+    </section>
+
+    <section id="en-security" lang="en">
+      <h2>11. Security</h2>
+      <p>Services with encryption in transit and secure credential storage are used. No system is infallible; keep backups of anything important.</p>
+    </section>
+
+    <section id="en-rights" lang="en">
+      <h2>12. Your rights</h2>
+      <p>You can access, correct and delete your data and object to its processing, in accordance with applicable law. For any question: <a href="mailto:support.auriccode@gmail.com">support.auriccode@gmail.com</a>.</p>
+    </section>
+
+    <section id="en-age" lang="en">
+      <h2>13. Age</h2>
+      <p>Auric is intended for people aged 14 or older. Auric does not verify users' age or collect data to do so.</p>
+    </section>
+
+    <section id="en-changes" lang="en">
+      <h2>14. Changes</h2>
+      <p>This policy may be updated. The current version is the one published here, with its date.</p>
+    </section>
+
+    <section id="en-contact" lang="en">
+      <h2>15. Contact</h2>
+      <p><a href="mailto:support.auriccode@gmail.com">support.auriccode@gmail.com</a></p>
     </section>
     <!-- AURIC_LEGAL_CONTENT_END -->
 
