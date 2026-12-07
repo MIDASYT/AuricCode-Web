@@ -32,7 +32,7 @@ jobs:
           node --input-type=module <<'JS'
           import {chromium} from 'playwright';
           const browser=await chromium.launch({executablePath:'/usr/bin/google-chrome',args:['--no-sandbox','--disable-dev-shm-usage']});
-          const checks=["#descargar","#instalacion","img[src=\"assets/windows.svg\"]"];
+          const checks=["#descargar","#instalacion",'img[src$="assets/windows.svg"]'];
           for(const item of [{name:'desktop',width:1440,height:900,mobile:false},{name:'android',width:390,height:844,mobile:true}]){
             const page=await browser.newPage({viewport:{width:item.width,height:item.height},isMobile:item.mobile,hasTouch:item.mobile,deviceScaleFactor:1});
             await page.goto('http://127.0.0.1:8999/',{waitUntil:'networkidle'});
