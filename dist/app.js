@@ -15,7 +15,11 @@
     if(release.installerUrl!==expected || release.publicDownloadUrl!==expected || !/^[a-f0-9]{64}$/i.test(release.sha256||'') || !Number.isSafeInteger(release.bytes) || release.bytes<100000)throw Error('Publicación inválida');
     link.href=expected;
     link.removeAttribute('aria-disabled');
-    link.textContent='Descargar EXE · '+release.version+' ↓';
+    link.textContent='Descargar EXE · '+release.version+' ';
+    const arrow=document.createElement('span');
+    arrow.setAttribute('aria-hidden','true');
+    arrow.textContent='↓';
+    link.appendChild(arrow);
     document.querySelectorAll('[data-version]').forEach(el=>el.textContent=release.version);
     if(hash)hash.textContent='SHA-256: '+release.sha256;
     if(status)status.textContent='Descarga oficial de AuricCode '+release.version+' disponible. Las versiones posteriores en desarrollo todavía no son publicaciones estables.';
