@@ -2,7 +2,7 @@
 (async function auricCodeRelease(){
   const link=document.querySelector('a[data-platform="windows"]');
   const status=document.getElementById('downloadStatus');
-  const hash=document.getElementById('download-hash');
+  const info=document.getElementById('windows-info');
   function unavailable(message){if(link){link.removeAttribute('href');link.setAttribute('aria-disabled','true');link.textContent='Descarga no disponible';}if(status)status.textContent=message;}
   unavailable('Comprobando versión disponible…');
   try{
@@ -20,8 +20,7 @@
     arrow.setAttribute('aria-hidden','true');
     arrow.textContent='↓';
     link.appendChild(arrow);
-    document.querySelectorAll('[data-version]').forEach(el=>el.textContent=release.version);
-    if(hash)hash.textContent='SHA-256: '+release.sha256;
-    if(status)status.textContent='Descarga oficial de AuricCode '+release.version+' disponible. Las versiones posteriores en desarrollo todavía no son publicaciones estables.';
+    if(info)info.textContent='v'+release.version+' · '+(release.bytes/1048576).toFixed(1)+' MB · Instalador de 64 bits';
+    if(status)status.textContent='Cuenta Auric opcional para sincronización; tus proyectos permanecen en tu PC.';
   }catch(error){unavailable('No se pudo comprobar la descarga oficial.');}
 })();
