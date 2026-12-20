@@ -21,6 +21,6 @@
     arrow.textContent='↓';
     link.appendChild(arrow);
     if(info)info.textContent='v'+release.version+' · '+(release.bytes/1048576).toFixed(1)+' MB · Instalador de 64 bits';
-    if(status)status.textContent='Cuenta Auric opcional para sincronización; tus proyectos permanecen en tu PC.';
+    if(status)status.textContent='La sincronización es opcional. Tus proyectos permanecen en tu PC.';
   }catch(error){unavailable('No se pudo comprobar la descarga oficial.');}
 })();
